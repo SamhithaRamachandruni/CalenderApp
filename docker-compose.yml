@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  beautiful-calendar:
+    build:
+      context: .
+      dockerfile: Dockerfile.simple
+    ports:
+      - "3000:80"
+    restart: unless-stopped

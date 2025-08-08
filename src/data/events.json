@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Daily Standup",
+    "date": "2025-08-07",
+    "startTime": "09:00",
+    "endTime": "09:30",
+    "color": "#f6be23",
+    "description": "Daily team standup meeting"
+  },
+  {
+    "id": 2,
+    "title": "Weekly Catchup",
+    "date": "2025-08-07",
+    "startTime": "14:30",
+    "endTime": "15:30",
+    "color": "#f6501e",
+    "description": "Weekly team catchup session"
+  },
+  {
+    "id": 3,
+    "title": "Code Review",
+    "date": "2025-08-08",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "color": "#4f46e5",
+    "description": "Weekly code review session"
+  },
+  {
+    "id": 4,
+    "title": "Client Meeting",
+    "date": "2025-08-09",
+    "startTime": "15:00",
+    "endTime": "16:30",
+    "color": "#059669",
+    "description": "Meeting with client to discuss project requirements"
+  },
+  {
+    "id": 5,
+    "title": "Sprint Planning",
+    "date": "2025-08-12",
+    "startTime": "09:00",
+    "endTime": "11:00",
+    "color": "#dc2626",
+    "description": "Planning for the next sprint"
+  },
+  {
+    "id": 6,
+    "title": "Design Review",
+    "date": "2025-08-12",
+    "startTime": "14:00",
+    "endTime": "15:00",
+    "color": "#7c3aed",
+    "description": "Review of new design mockups"
+  },
+  {
+    "id": 7,
+    "title": "Team Lunch",
+    "date": "2025-08-15",
+    "startTime": "12:00",
+    "endTime": "13:30",
+    "color": "#ea580c",
+    "description": "Monthly team lunch"
+  },
+  {
+    "id": 8,
+    "title": "Retrospective",
+    "date": "2025-08-22",
+    "startTime": "16:00",
+    "endTime": "17:00",
+    "color": "#0891b2",
+    "description": "Sprint retrospective meeting"
+  },
+  {
+    "id": 9,
+    "title": "Training Session",
+    "date": "2025-08-25",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "color": "#be185d",
+    "description": "Technical training session"
+  },
+  {
+    "id": 10,
+    "title": "Project Demo",
+    "date": "2025-08-28",
+    "startTime": "14:00",
+    "endTime": "15:30",
+    "color": "#16a34a",
+    "description": "Demo of completed project features"
+  },
+  {
+    "id": 11,
+    "title": "Conflict Event 1",
+    "date": "2025-08-07",
+    "startTime": "09:15",
+    "endTime": "09:45",
+    "color": "#ef4444",
+    "description": "This event conflicts with Daily Standup"
+  },
+  {
+    "id": 12,
+    "title": "Conflict Event 2",
+    "date": "2025-08-07",
+    "startTime": "14:45",
+    "endTime": "15:15",
+    "color": "#8b5cf6",
+    "description": "This event conflicts with Weekly Catchup"
+  }
+]
